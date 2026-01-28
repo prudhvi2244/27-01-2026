@@ -1,0 +1,106 @@
+/*
+1)Create an abstract class vehicle
+ a)abstract method start()
+ b)concrete method fuel type
+  Create subclasses Car and Bike and implement start method
+
+2)Create an abstract class Notification
+ a)abstract method send(String message)
+ b)concrete method logNotification
+  Create subclasses
+   a)EmailNotification
+   b)SMSNotification
+
+3)interface Logger
+ a)method log(String message)
+ implement
+  a)FileLogger
+  b)Database Logger
+
+4)interface StorageService
+ a)Methods upload() and download()
+ implement
+  a)AWSStorage
+  b)AzureStorage
+
+
+Abstract Class                         
+==========================================================
+1)when we know about the implementation
+  but not fully then we have to use abstract class
+
+interface:
+================
+1)When implementation is not known, then choose interface
+
+
+inheritance:
+========================
+1)It is also called as IS-A Relationship
+2)we use extends keyword to implement inheritance
+3)The main advatange of inheritance is Code-Reusability
+
+There are 5 types of Inheritance
+=======================================
+1)Single Inheritance
+2)Multiple
+3)Multilevel
+4)Hierarchical
+5)Hybrid
+
+
+Ex : 
+=====================
+class Child extends Parent{
+
+}
+
+** Whatever the data present in parent class by default available to child class
+** Data PResent inn Child class not visible to Parent class
+** We can use PArent class Reference to hold child class object
+** we cannot use child class Reference to hold Parent class object
+
+
+polymorphism
+===================================
+1)Overloading
+2)Overriding
+
+a)Polymorphism many forms
+b)There are two types of polymorphism
+c)The ability of an object to take many forms is called polymorphism
+
+  1)Compile time polymorphism
+    a)also called as static binding
+    b)achieved by method overloading
+
+  2)Runtime polymorphism
+    a)also called as dynamic binding
+    b)achieved by method overriding
+
+
+Compile time polymorphism
+=========================================
+1)When there are multiple methods with same name but different parameters
+  in the same class is called method overloading
+2)It is also called as static binding because the method to be called is
+  determined at compile time
+3)It is achieved by
+    a)changing number of arguments
+    b)changing data types of arguments
+    c)changing sequence of arguments
+
+
+Runtime polymorphism
+=========================================
+1)When a subclass provides a specific implementation of a method that is already
+  provided by its parent class is called method overriding
+2)It is also called as dynamic binding because the method to be called is
+  determined at runtime
+3)It is achieved by
+    a)same method name
+    b)same number of arguments
+    c)same data types of arguments
+
+
+*/
